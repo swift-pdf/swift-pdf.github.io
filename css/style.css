@@ -17,6 +17,7 @@
 body { margin: 0; line-height: 1.55; }
 a { color: var(--primary); }
 img, canvas { max-width: 100%; }
+[hidden] { display: none !important; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 
